@@ -10,14 +10,17 @@
     <link href="https://fonts.googleapis.com/css2?family=Averia+Sans+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Chicle&display=swap" rel="stylesheet">
     <title>ALPHAnometry</title>
 
+</head>
+
     <header class="fixed top-0 left-0 w-full z-50 bg-(--box1bg)/60 backdrop-blur-xl border-b border-white/20 shadow-md px-[3vw] py-[1.2vw]">
         <div class="w-full max-w-[1600px] mx-auto flex flex-row justify-between items-center gap-[2vw]">
 
-            <a href="#" class="shrink-0 whitespace-nowrap font-bold text-[clamp(11px,2vw,26px)] text-(--box7textcolor) [font-family:var(--font2)] tracking-wide">
+            <a href="#" class="shrink-0 whitespace-nowrap font-bold text-[clamp(11px,2vw,26px)] text-(--box7textcolor) [font-family:var(--font1)] tracking-wide">
                 π ALPHAnometry
             </a>
 
-            <nav class="flex flex-row items-center gap-[2.2vw]">
+            <nav class="flex flex-wrap justify-center items-center
+                gap-2 sm:gap-4 lg:gap-[2.2vw]">
                 <a href="#about"
                 class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
                     About Me
@@ -46,13 +49,11 @@
 
     </div>
     </header>
-</head>
 
 
 <body class = " w-full md:w-auto">
 
     <section class="relative w-full h-auto bg-(--box1bg) flex items-end justify-center overflow-hidden px-[3vw] pt-[4vw] pb-0">
-        <!-- Forced flex-row with bottom alignment so the image sits flush on the bottom edge -->
         <div class="w-full max-w-[1400px] flex flex-row justify-between items-end gap-[2vw]">
 
 
@@ -89,169 +90,173 @@
     </section>
 
 
-    <section class="px-30 pb-20 h-auto w-full bg-(--box2bg) flex flex-col justify-end items-center">
+    <section class="px-4 sm:px-10 md:px-20 lg:px-30 pt-10 pb-12 md:pb-20 min-h-screen w-full bg-(--box2bg) flex flex-col justify-center md:justify-end items-center overflow-hidden">
 
-
-        <h2 class=" scale-x-[1.2] scale-y-[1.2]  intro-title
-           text-center text-[clamp(80px,16vw,300px)]
-           leading-[0.8] font-bold
-           [font-family:var(--font1)]
-           text-(--box2textcolor)">
+        <h2 class="intro-title scale-[0.8]
+        text-center text-[clamp(42px,13vw,300px)]
+        leading-[0.85] font-bold tracking-tight
+        [font-family:var(--font1)]
+        text-(--box2textcolor)  select-none">
             Introduction
         </h2>
 
-        <div class = "rounded-[25px] border-25 border-b-100 border-(--box1bg) shadow-[10px_10px_10px_rgba(0,0,0,0.5)] object-cover"> 
-            <video class="h-140 w-full" controls playsinline>
-                    <source src="images/intro vid-copy.mp4" type="video/mp4">
+
+        <div class="w-full max-w-5xl rounded-[20px] md:rounded-[25px] 
+            border-8 sm:border-16 md:border-25 
+            border-b-32 sm:border-b-64 md:border-b-100 
+            border-(--box1bg) bg-(--box1bg)
+            shadow-[10px_10px_20px_rgba(0,0,0,0.5)] overflow-hidden
+            transition-transform duration-300 ease-out
+            hover:-rotate-1 sm:hover:-rotate-2 hover:scale-[1.01]">
+
+            <video class="w-full aspect-video max-h-[70vh] object-cover block" controls playsinline>
+                <source src="images/intro vid-copy.mp4" type="video/mp4">
             </video>
         </div>
+
     </section>
     
 
-    <section id="about" class="p-10 h-180 w-full bg-(--box3bg) flex flex-row justify-center items-center">
+    <section id="about" class="px-5 py-14 sm:p-10 lg:p-16 min-h-screen lg:min-h-[45rem] w-full bg-(--box3bg) flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-16 overflow-hidden">
 
-        <div class="flex flex-col justify-center items-center">
-            <img class="h-130 w-110 object-cover"
+        <div class="flex flex-col justify-center items-center shrink-0">
+            <img class="w-64 h-72 sm:w-80 sm:h-96 lg:w-110 lg:h-130 object-cover rounded-2xl"
                 src="images/gifthinking.gif"
                 alt="Picture">
 
-            <h1 class="-mt-4 about-title text-[100px] leading-none
+            <h1 class="-mt-3 sm:-mt-4 about-title text-[clamp(48px,12vw,100px)] leading-none text-center
                 [font-family:var(--font1)]
-                text-(--box3textcolor) text-shadow-lg">
+                text-(--box3textcolor) text-shadow-lg select-none">
                 About Me
             </h1>
-
         </div>
 
-       <div class="flex flex-col justify-items-start gap-10">
-            <div class = "flex flex-col justify-items-start">
-                    <h2 class = "text-[50px] [font-family:var(--font1)] text-(--box3textcolor)">The Basics</h2>
-                        <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">𖡡 Based in: Sapian, Capiz</p>
-                        <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">✍︎ Currently: BS Information Technology Student</p>
-                        <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">★ Interests: Technology, creativity, music, and dance</p>
+        <div class="flex flex-col justify-start gap-8 lg:gap-10 max-w-2xl w-full text-left">
+            <div class="flex flex-col gap-1.5 sm:gap-2">
+                <h2 class="text-[clamp(32px,5vw,50px)] leading-tight [font-family:var(--font1)] text-(--box3textcolor)">
+                    The Basics
+                </h2>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    𖡡 Based in: Sapian, Capiz
+                </p>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    ✍︎ Currently: BS Information Technology Student
+                </p>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    ★ Interests: Technology, creativity, music, and dance
+                </p>
             </div>
 
-
-            <div class = "flex flex-col justify-items-start"> 
-                <h2 class = "text-[50px] [font-family:var(--font1)] text-(--box3textcolor)">Random Facts</h2>
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">⎚ K-drama enthusiast — especially thriller, action, and rom-com.</p>
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">⏾ Night owl — my energy sometimes shows up after sunset.</p>
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box3textcolor)">𓀡 Omnivert — I enjoy socializing, but I also appreciate my alone time.</p>
+            <div class="flex flex-col gap-1.5 sm:gap-2"> 
+                <h2 class="text-[clamp(32px,5vw,50px)] leading-tight [font-family:var(--font1)] text-(--box3textcolor)">
+                    Random Facts
+                </h2>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    ⎚ K-drama enthusiast — especially thriller, action, and rom-com.
+                </p>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    ⏾ Night owl — my energy sometimes shows up after sunset.
+                </p>
+                <p class="text-[clamp(16px,2.2vw,25px)] leading-snug [font-family:var(--font2)] text-(--box3textcolor)">
+                    𓀡 Omnivert — I enjoy socializing, but I also appreciate my alone time.
+                </p>
             </div>
-
         </div>
+
     </section>
     
 
-    <section id="skills" class="p-20 h-full w-full bg-(--box4bg) flex flex-col justify-center items-center gap-5 shadow-lg">
-        <h1 class = "-mt-4 skill-title text-[100px] leading-none
-                [font-family:var(--font1)]
-                text-(--box4textcolor) text-shadow-lg">Skills/Tools</h1>
+    <section id="skills" class="px-5 py-14 sm:p-12 lg:p-20 min-h-full w-full bg-(--box4bg) flex flex-col justify-center items-center gap-10 lg:gap-12 shadow-lg overflow-hidden">
 
-        <div class = "flex flex-col justify-items-start gap-2">
+        <h1 class="skill-title text-[clamp(44px,11vw,100px)] leading-none text-center
+            [font-family:var(--font1)]
+            text-(--box4textcolor) text-shadow-lg select-none">
+            Skills/Tools
+        </h1>
 
-            <h2 class = "text-[50px] leading-none [font-family:var(--font1)] text-(--box4textcolor)"> Creative Tools</h2>
+        <div class="w-full max-w-6xl flex flex-col gap-10 lg:gap-12">
 
-            <div class = "flex flex-row justify-items-start gap-20">    
+            <div class="flex flex-col items-center lg:items-start gap-5">
+                <h2 class="text-[clamp(28px,5vw,50px)] leading-none text-center lg:text-left [font-family:var(--font1)] text-(--box4textcolor)">
+                    Creative Tools
+                </h2>
 
-                <div class=" flex flex-row justify-center items-center  
-                            transition-all duration-300 ease-in-out
-                            hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
-                    <img class = "h20 w-20" src="images/Canva.png" alt="canva icon">
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box4textcolor) ">Canva</p>
+                <div class="w-full flex flex-wrap justify-center lg:justify-start items-center gap-6 sm:gap-10 lg:gap-14">
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-3
+                                transition-all duration-300 ease-in-out
+                                hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
+                        <img class="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-contain" src="images/Canva.png" alt="canva icon">
+                        <p class="text-[clamp(16px,2vw,25px)] leading-tight [font-family:var(--font2)] text-(--box4textcolor)">Canva</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-3
+                                transition-all duration-300 ease-in-out
+                                hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
+                        <img class="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-contain" src="images/figma.webp" alt="figma icon">
+                        <p class="text-[clamp(16px,2vw,25px)] leading-tight [font-family:var(--font2)] text-(--box4textcolor)">Figma</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-3
+                                transition-all duration-300 ease-in-out
+                                hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
+                        <img class="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-cover rounded-full" src="images/CapcutIcon.png" alt="capcut icon">
+                        <p class="text-[clamp(16px,2vw,25px)] leading-tight [font-family:var(--font2)] text-(--box4textcolor)">Capcut</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-3
+                                transition-all duration-300 ease-in-out
+                                hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
+                        <img class="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-cover rounded-full" src="images/Alight-Motion-Logo.png" alt="Alight Motion icon">
+                        <p class="text-[clamp(16px,2vw,25px)] leading-tight [font-family:var(--font2)] text-(--box4textcolor)">Alight Motion</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-3
+                                transition-all duration-300 ease-in-out
+                                hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
+                        <img class="h-14 w-14 sm:h-16 sm:w-16 lg:h-20 lg:w-20 object-cover rounded-full" src="images/bandlab.jpg" alt="bandlab icon">
+                        <p class="text-[clamp(16px,2vw,25px)] leading-tight [font-family:var(--font2)] text-(--box4textcolor)">BandLab</p>
+                    </div>
+
                 </div>
-
-                <div class="flex flex-row justify-center items-center  
-                            transition-all duration-300 ease-in-out
-                            hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
-                    <img class = "h20 w-20" src="images/figma.webp" alt="figma icon">
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box4textcolor) ">Figma</p>
-                </div>
-
-                <div class="flex flex-row justify-center items-center  gap-2  
-                            transition-all duration-300 ease-in-out
-                            hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
-                    <img class = "h12 w-12  rounded-[50px]" src="images/CapcutIcon.png" alt="capcut icon">
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box4textcolor) ">Capcut</p>
-                </div>
-
-                <div class="flex flex-row justify-center items-center 
-                            transition-all duration-300 ease-in-out
-                            hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
-                    <img class = "h20 w-20  rounded-[50px]" src="images/Alight-Motion-Logo.png" alt="Alight Motion icon">
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box4textcolor) ">Alight Motion</p>
-                </div>
-
-                <div class="flex flex-row justify-center items-center  gap-2  
-                            transition-all duration-300 ease-in-out
-                            hover:scale-110 hover:drop-shadow-[0_0_12px_rgba(255,255,255,0.8)] cursor-pointer">
-                    <img class = "h12 w-12  rounded-[50px]" src="images/bandlab.jpg" alt="bandlab icon">
-                    <p class = "text-[25px] [font-family:var(--font2)] text-(--box4textcolor) ">BandLab</p>
-                </div>
-
             </div>
 
+            <div class="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-16 text-center sm:text-left">
 
-
-
-            <div class="w-full flex flex-row justify-center items-start gap-30 lg:gap-36">
-
-                <!-- PERSONAL SKILLS -->
-                <div class="flex flex-col gap-5">
-
-                    <h2 class="text-[35px] md:text-[45px] leading-none
-                            [font-family:var(--font1)]
-                            text-(--box4textcolor)">
+                <div class="flex flex-col gap-3 sm:gap-4">
+                    <h2 class="text-[clamp(28px,4vw,45px)] leading-none [font-family:var(--font1)] text-(--box4textcolor)">
                         Personal Skills
                     </h2>
-
-                    <div class="flex flex-col gap-2">
-
-                        <p class="skill-item text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ Leadership</p>
-                        <p class="skill-item text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ Communication</p>
-                        <p class="skill-item text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ Creativity</p>
-                        <p class="skill-item text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ Teamwork</p>
-
+                    <div class="flex flex-col gap-1.5 sm:gap-2">
+                        <p class="skill-item text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ Leadership</p>
+                        <p class="skill-item text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ Communication</p>
+                        <p class="skill-item text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ Creativity</p>
+                        <p class="skill-item text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ Teamwork</p>
                     </div>
                 </div>
 
-
-                <!-- FRONT-END -->
-                <div class="flex flex-col gap-5">
-
-                    <h2 class="text-[35px] md:text-[45px] leading-none
-                            [font-family:var(--font1)]
-                            text-(--box4textcolor)">
+                <div class="flex flex-col gap-3 sm:gap-4">
+                    <h2 class="text-[clamp(28px,4vw,45px)] leading-none [font-family:var(--font1)] text-(--box4textcolor)">
                         Front-End
                     </h2>
-
-                    <div class="flex flex-col gap-2">
-
-                        <p class="skill-item2 text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ HTML</p>
-                        <p class="skill-item2 text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ CSS / Tailwind</p>
-
+                    <div class="flex flex-col gap-1.5 sm:gap-2">
+                        <p class="skill-item2 text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ HTML</p>
+                        <p class="skill-item2 text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ CSS / Tailwind</p>
                     </div>
                 </div>
 
-
-                <!-- BACK-END -->
-                <div class="flex flex-col gap-5">
-
-                    <h2 class="text-[35px] md:text-[45px] leading-none
-                            [font-family:var(--font1)]
-                            text-(--box4textcolor)">
+                <div class="flex flex-col gap-3 sm:gap-4">
+                    <h2 class="text-[clamp(28px,4vw,45px)] leading-none [font-family:var(--font1)] text-(--box4textcolor)">
                         Back-End
                     </h2>
-
-                    <div class="flex flex-col gap-2">
-
-                        <p class="skill-item3 text-[22px] [font-family:var(--font2)] text-(--box4textcolor)">✩ Python</p>
-
+                    <div class="flex flex-col gap-1.5 sm:gap-2">
+                        <p class="skill-item3 text-[clamp(16px,2vw,22px)] [font-family:var(--font2)] text-(--box4textcolor)">✩ Python</p>
                     </div>
                 </div>
 
             </div>
 
+        </div>
 
     </section>
     
@@ -507,26 +512,27 @@
 
 
     
-    <section id="exhibit" class="min-h-screen w-full px-20 py-5
-            bg-(--box7bg) flex flex-col">
+    <section id="exhibit" class="min-h-screen w-full px-5 py-12 sm:px-10 md:px-14 lg:px-20
+            bg-(--box7bg) flex flex-col justify-center overflow-hidden">
 
-        <h1 class=" -mt-4 skill-title pt-10 text-[100px] text-left text-[100px] [font-family:var(--font1)] text-(--box7textcolor)">
+        <h1 class="skill-title pt-2 pb-6 lg:pt-6 lg:pb-10 text-[clamp(44px,11vw,100px)] leading-none text-center lg:text-left [font-family:var(--font1)] text-(--box7textcolor) select-none">
             Exhibit Visit
         </h1>
 
-        <div class = "flex flex-row justify-center items-center gap-5">
-            <div class="w-full max-w-[400px] h-[600px]
-                flex flex-col
-                rounded-[25px] border-20 items-center
-                gallery-float rotate-8
+        <div class="w-full max-w-7xl mx-auto flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-14">
+
+            <div class="w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px] h-[440px] sm:h-[540px] lg:h-[600px] shrink-0
+                flex flex-col overflow-hidden
+                rounded-[20px] sm:rounded-[25px] border-12 sm:border-16 lg:border-20 items-center
+                gallery-float rotate-2 sm:rotate-4 lg:rotate-8
                 transition-all duration-500 ease-in-out
                 hover:shadow-[0_0_30px_rgba(255,255,255,0.8)]
                 hover:scale-105">
 
-                <img class="h-1/3 w-full object-cover border-b-5"
+                <img class="h-1/3 w-full object-cover border-b-4 sm:border-b-5"
                     src="images/exhibitp3.jpg" alt="Group photo">
 
-                <img class="h-1/3 w-full object-cover border-b-5"
+                <img class="h-1/3 w-full object-cover border-b-4 sm:border-b-5"
                     src="images/exhibitp1.jpg" alt="Solo photo">
 
                 <img class="h-1/3 w-full object-cover"
@@ -534,77 +540,122 @@
 
             </div>
 
+            <div class="w-full flex flex-col justify-center items-center px-2 sm:p-6 lg:p-8 gap-5 sm:gap-6">
 
-            <div class="w-full flex flex-col justify-center items-center p-6 md:p-10 gap-6">
-
-                <h2 class="w-full max-w-[900px] text-[32px] md:text-[50px] whitespace-nowrap
+                <h2 class="w-full max-w-[900px] text-[clamp(24px,4vw,50px)] leading-tight xl:whitespace-nowrap
                         text-center [font-family:var(--font1)]
                         text-(--box7textcolor)">
                     A Day of Discoveries, Creativity, and Inspiration
                 </h2>
 
-            <div class="w-full max-w-[850px] text-[16px] md:text-[20px]
-                leading-relaxed text-justify
-                [font-family:var(--font2)]
-                text-(--box7textcolor) space-y-5">
+                <div class="w-full max-w-[850px] text-[15px] sm:text-[17px] lg:text-[20px]
+                    leading-relaxed text-left sm:text-justify
+                    [font-family:var(--font2)]
+                    text-(--box7textcolor) space-y-4 sm:space-y-5">
 
-                <p>
-                    <strong>December 7, 2026</strong>
-                </p>
+                    <p>
+                        <strong>December 7, 2026</strong>
+                    </p>
 
-                <p>
-                    Who knew learning could be this fun? Today, we had the chance
-                    to explore the 3rd Year's Project Exhibit, where creativity,
-                    technology, and countless ideas came to life!
-                </p>
+                    <p>
+                        Who knew learning could be this fun? Today, we had the chance
+                        to explore the 3rd Year's Project Exhibit, where creativity,
+                        technology, and countless ideas came to life!
+                    </p>
 
-                <p>
-                    I enjoyed trying out the different projects, especially because
-                    I got to experience them with my two friends, Jolz and Lyren.
-                    From exciting activities to challenging games, every corner
-                    of the exhibit had something interesting to offer. One of my
-                    favorites was their DIY photobooth, along with the fun games
-                    that tested our skills and patience. The case game was especially
-                    challenging, but that's what made it even more exciting!
-                </p>
+                    <p>
+                        I enjoyed trying out the different projects, especially because
+                        I got to experience them with my two friends, Jolz and Lyren.
+                        From exciting activities to challenging games, every corner
+                        of the exhibit had something interesting to offer. One of my
+                        favorites was their DIY photobooth, along with the fun games
+                        that tested our skills and patience. The case game was especially
+                        challenging, but that's what made it even more exciting!
+                    </p>
 
-                <p>
-                    What amazed me the most was realizing how these projects were
-                    created by students who are also still learning, just like us.
-                    Seeing what they were able to accomplish made me think,
-                    "Wow, someday, I want to create something like this too!"
-                    Their work reminded me that great ideas don't have to start
-                    perfectly. Sometimes, all it takes is curiosity, creativity,
-                    teamwork, and the courage to try.
-                </p>
+                    <p>
+                        What amazed me the most was realizing how these projects were
+                        created by students who are also still learning, just like us.
+                        Seeing what they were able to accomplish made me think,
+                        "Wow, someday, I want to create something like this too!"
+                        Their work reminded me that great ideas don't have to start
+                        perfectly. Sometimes, all it takes is curiosity, creativity,
+                        teamwork, and the courage to try.
+                    </p>
 
-                <p>
-                    Overall, the exhibit was more than just a fun experience.
-                    It gave me new ideas, inspiration, and a glimpse of what we
-                    could achieve as future IT professionals.
-                </p>
+                    <p>
+                        Overall, the exhibit was more than just a fun experience.
+                        It gave me new ideas, inspiration, and a glimpse of what we
+                        could achieve as future IT professionals.
+                    </p>
 
-                <p class="font-semibold text-center pt-3">
-                    A day full of fun, a mind full of ideas, and a little more
-                    motivation to create something amazing someday!
-                </p>
+                    <p class="font-semibold text-center pt-3">
+                        A day full of fun, a mind full of ideas, and a little more
+                        motivation to create something amazing someday!
+                    </p>
 
+                </div>
             </div>
+
+        </div>
     </section>
 
 
-    <section id="contacts" class="p-10 h-full w-full bg-(--box6bg) flex flex-col justify-center">
-        
-        <div class="flex flex-col justify-center p-10">
-            <a href="mailto:aandrade@filamer.edu.ph" class = "text-[25px] [font-family:var(--font2)] text-(--box6textcolor) ">🖂 Email: aandrade@filamer.edu.ph</a>
-            <a href="https://www.facebook.com/alphamae.andrade" class = "text-[25px] [font-family:var(--font2)] text-(--box6textcolor) ">ⓕ Facebook: Alpha Mae Andrade</a>
-            <a href="https://github.com/Alphayhton" target="_blank" class = "text-[25px] [font-family:var(--font2)] text-(--box6textcolor) ">☍ Github: https://github.com/Alphayhton</a>
-            <h1 class = "-mt-4 skill-title text-right text-[100px] leading-none [font-family:var(--font1)] text-(--box4textcolor) text-shadow-lg">Contact Me</h1>
+    <section id="contacts" class="px-5 py-12 sm:p-10 lg:p-16 min-h-full w-full bg-(--box6bg) flex flex-col justify-center overflow-hidden">
+
+        <div class="w-full max-w-6xl mx-auto flex flex-col justify-center gap-6 sm:gap-8 p-2 sm:p-6 lg:p-10">
+
+            <div class="flex flex-col gap-3 sm:gap-4">
+                <a href="mailto:aandrade@filamer.edu.ph"
+                    class="text-[clamp(16px,2.2vw,25px)] leading-snug break-all sm:break-normal hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
+                    🖂 Email: aandrade@filamer.edu.ph
+                </a>
+
+                <a href="https://www.facebook.com/alphamae.andrade" target="_blank" rel="noopener noreferrer"
+                    class="text-[clamp(16px,2.2vw,25px)] leading-snug hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
+                    ⓕ Facebook: Alpha Mae Andrade
+                </a>
+
+                <a href="https://github.com/Alphayhton" target="_blank" rel="noopener noreferrer"
+                    class="text-[clamp(16px,2.2vw,25px)] leading-snug break-all sm:break-normal hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
+                    ☍ Github: https://github.com/Alphayhton
+                </a>
+            </div>
+
+            <h1 class="mt-2 sm:-mt-4 skill-title text-center sm:text-right text-[clamp(44px,11vw,100px)] leading-none [font-family:var(--font1)] text-(--box4textcolor) text-shadow-lg select-none">
+                Contact Me
+            </h1>
+
         </div>
 
     </section>
 
 </body>
+
+<footer class="w-full bg-(--box1bg) text-(--box1textcolor) px-6 py-10">
+
+    <div class="flex flex-col items-center justify-center gap-5">
+
+        <h2 class="text-4xl font-bold tracking-wide
+                   [font-family:var(--font1)] ">
+            π ALPHAnometry
+        </h2>
+
+        <p class="text-(--box1textcolor) text-sm text-center">
+            One name, many sides, endless possibilities.
+        </p>
+
+        <div class="w-full max-w-3xl border-t border-(--box1textcolor) pt-5">
+
+            <p class=" text-(--box1textcolor) text-xs text-center">
+                © December, 9 2026
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
 
 
 </html>
