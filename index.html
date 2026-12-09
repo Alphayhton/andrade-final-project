@@ -15,7 +15,7 @@
 <header class="fixed top-0 left-0 w-full z-50 bg-(--box1bg)/60 backdrop-blur-xl border-b border-white/20 shadow-md px-3 sm:px-6 lg:px-[3vw] py-2.5 sm:py-3 lg:py-[1.2vw]">
     <div class="w-full max-w-[1600px] mx-auto flex flex-row justify-between items-center gap-2 sm:gap-4 lg:gap-[2vw]">
 
-        <a href="#" class="shrink-0 whitespace-nowrap font-bold text-[clamp(13px,2.2vw,26px)] text-(--box7textcolor) [font-family:var(--font1)] tracking-wide transition-opacity hover:opacity-80">
+        <a href="#home" class="shrink-0 whitespace-nowrap font-bold text-[clamp(13px,2.2vw,26px)] text-(--box7textcolor) [font-family:var(--font1)] tracking-wide transition-opacity hover:opacity-80">
             π ALPHAnometry
         </a>
 
@@ -61,12 +61,12 @@
 
 
 
-<body class = " mx-5 w-full md:w-auto">
+<body class = " ml-5 mr-5 w-full md:w-auto">
 
 
     <!--Page 1 Profile Pic-->
 
-    <section class="relative w-full h-auto bg-(--box1bg) flex items-end justify-center overflow-hidden px-[3vw] pt-[4vw] pb-0">
+    <section id= "home" class="relative w-full h-auto bg-(--box1bg) flex items-end justify-center overflow-hidden px-[3vw] pt-[4vw] pb-0">
         <div class="w-full max-w-[1400px] flex flex-row justify-between items-end gap-[2vw]">
 
 
@@ -104,7 +104,8 @@
 
     <!--Page 2 Video Introduction-->
 
-    <section class="px-4 sm:px-10 md:px-20 lg:px-30 pt-10 pb-12 md:pb-20  w-full bg-(--box2bg) flex flex-col justify-center md:justify-end items-center overflow-hidden">
+    <section class="bg-[url('./images/videobg.png')]
+           bg-cover bg-center bg-no-repeat px-4 sm:px-10 md:px-20 lg:px-30 pt-10 pb-12 md:pb-20  w-full bg-(--box2bg) flex flex-col justify-center md:justify-end items-center overflow-hidden">
 
         <h2 class="intro-title scale-[0.8]
         text-center text-[clamp(42px,13vw,300px)]
@@ -532,37 +533,38 @@
 
     <!--Page 6 Contact ME-->
 
-    <section id="contacts" class="px-5 py-14 sm:p-10 lg:p-16 min-h-full w-full bg-(--box6bg) flex flex-col justify-center overflow-hidden">
+    <section id="contacts" class="px-5 py-14 sm:p-10 lg:p-16 min-h-full w-full bg-[url('./images/contactbg.png')]
+        bg-cover bg-center bg-no-repeat flex flex-col justify-center overflow-hidden">
 
-    <div class="w-full max-w-6xl mx-auto flex flex-col justify-center gap-8 sm:gap-10 p-2 sm:p-6 lg:p-5">
+        <div class="w-full max-w-6xl mx-auto flex flex-col justify-center items-center gap-8 sm:gap-10 p-2 sm:p-6 lg:p-5">
 
-            <div class="flex flex-col items-center sm:items-start gap-4 sm:gap-5">
+            <div class="w-full flex flex-col justify-center items-center text-center gap-4 sm:gap-5">
                 <a href="mailto:aandrade@filamer.edu.ph"
-                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
+                    class="group inline-flex items-center justify-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
                         [font-family:var(--font2)] text-(--box6textcolor)
-                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                        transition-all duration-300 ease-out hover:-translate-y-0.5 hover:underline">
                     <span>🖂 Email: aandrade@filamer.edu.ph</span>
                 </a>
 
                 <a href="https://www.facebook.com/alphamae.andrade" target="_blank" rel="noopener noreferrer"
-                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug
+                    class="group inline-flex items-center justify-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug
                         [font-family:var(--font2)] text-(--box6textcolor)
-                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                        transition-all duration-300 ease-out hover:-translate-y-0.5 hover:underline">
                     <span>ⓕ Facebook: Alpha Mae Andrade</span>
                 </a>
 
                 <a href="https://github.com/Alphayhton" target="_blank" rel="noopener noreferrer"
-                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
+                    class="group inline-flex items-center justify-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
                         [font-family:var(--font2)] text-(--box6textcolor)
-                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                        transition-all duration-300 ease-out hover:-translate-y-0.5 hover:underline">
                     <span>☍ Github: https://github.com/Alphayhton</span>
                 </a>
-            </div>
 
-            <h1 class="skill-title text-center sm:text-right text-[clamp(44px,11vw,100px)] leading-none
+                <h1 class="skill-title w-full text-center text-[clamp(44px,11vw,100px)] leading-none
                     [font-family:var(--font1)] text-(--box4textcolor) text-shadow-lg select-none">
-                Contact Me
-            </h1>
+                    Contact Me
+                </h1>
+            </div>
 
         </div>
 
@@ -571,17 +573,17 @@
 
     <!--Page 7 Exhibit-->
     
-    <section id="exhibit" class="min-h-screen w-full px-5 py-12 sm:px-10 md:px-14 lg:px-20
+    <section id="exhibit" class=" min-h-screen w-full px-5 py-12 sm:px-10 md:px-14 lg:px-20
             bg-(--box7bg) flex flex-col justify-center overflow-hidden">
 
-        <h1 class="skill-title pt-2 pb-6 lg:pt-6 lg:pb-10 text-[clamp(44px,11vw,100px)] leading-none text-center lg:text-left [font-family:var(--font1)] text-(--box7textcolor) select-none">
+        <h1 class="skill-title p-10 lg:pt-6 lg:pb-10 text-[clamp(44px,11vw,100px)] leading-none text-center lg:text-left [font-family:var(--font1)] text-(--box7textcolor) select-none">
             Exhibit Visit 
         </h1>
 
         <div class=" w-full max-w-7xl mx-auto flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-14">
 
            
-            <div class=" relative w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]
+            <div class=" m-5 relative w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]
                         h-[440px] sm:h-[540px] lg:h-[600px] shrink-0
                         flex flex-col overflow-hidden
                         rounded-[20px] sm:rounded-[25px] border-12 sm:border-16 lg:border-20
