@@ -12,46 +12,59 @@
 
 </head>
 
-    <header class="fixed top-0 left-0 w-full z-50 bg-(--box1bg)/60 backdrop-blur-xl border-b border-white/20 shadow-md px-[3vw] py-[1.2vw]">
-        <div class="w-full max-w-[1600px] mx-auto flex flex-row justify-between items-center gap-[2vw]">
+<header class="fixed top-0 left-0 w-full z-50 bg-(--box1bg)/60 backdrop-blur-xl border-b border-white/20 shadow-md px-3 sm:px-6 lg:px-[3vw] py-2.5 sm:py-3 lg:py-[1.2vw]">
+    <div class="w-full max-w-[1600px] mx-auto flex flex-row justify-between items-center gap-2 sm:gap-4 lg:gap-[2vw]">
 
-            <a href="#" class="shrink-0 whitespace-nowrap font-bold text-[clamp(11px,2vw,26px)] text-(--box7textcolor) [font-family:var(--font1)] tracking-wide">
-                π ALPHAnometry
+        <a href="#" class="shrink-0 whitespace-nowrap font-bold text-[clamp(13px,2.2vw,26px)] text-(--box7textcolor) [font-family:var(--font1)] tracking-wide transition-opacity hover:opacity-80">
+            π ALPHAnometry
+        </a>
+
+        <nav aria-label="Primary Navigation" class="flex flex-nowrap sm:flex-wrap justify-end sm:justify-center items-center
+            gap-1.5 sm:gap-4 lg:gap-[2.2vw] overflow-x-auto sm:overflow-visible no-scrollbar">
+
+            <a href="#about"
+                class="nav-link shrink-0 whitespace-nowrap text-[clamp(11px,1.5vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
+                About Me
             </a>
 
-            <nav class="flex flex-wrap justify-center items-center
-                gap-2 sm:gap-4 lg:gap-[2.2vw]">
-                <a href="#about"
-                class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
-                    About Me
-                </a>
+            <a href="#skills"
+                class="nav-link shrink-0 whitespace-nowrap text-[clamp(11px,1.5vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
+                Skills / Tools
+            </a>
 
-                <a href="#skills"
-                class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
-                    Skills / Tools
-                </a>
+            <a href="#projects"
+                class="nav-link shrink-0 whitespace-nowrap text-[clamp(11px,1.5vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
+                Projects
+            </a>
 
-                <a href="#projects"
-                class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
-                    Projects
-                </a>
 
-                <a href="#exhibit"
-                class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
-                    Exhibit Visit
-                </a>
+            <a href="#contacts"
+                class="nav-link shrink-0 whitespace-nowrap text-[clamp(11px,1.5vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
+                Contacts
+            </a>
 
-                <a href="#contacts"
-                class="nav-link whitespace-nowrap text-[clamp(8px,1.4vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
-                    Contacts
-                </a>
-            </nav>
+            <a href="#exhibit"
+                class="nav-link shrink-0 whitespace-nowrap text-[clamp(11px,1.5vw,20px)] text-(--box1textcolor) [font-family:var(--font2)] transition-opacity hover:opacity-75">
+                Exhibit Visit
+            </a>
+
+        </nav>
 
     </div>
-    </header>
+</header>
 
 
-<body class = " w-full md:w-auto">
+
+
+<!--Hi sir, Butangan ko po comment kay galasa ko:))-->
+
+
+
+
+<body class = " mx-5 w-full md:w-auto">
+
+
+    <!--Page 1 Profile Pic-->
 
     <section class="relative w-full h-auto bg-(--box1bg) flex items-end justify-center overflow-hidden px-[3vw] pt-[4vw] pb-0">
         <div class="w-full max-w-[1400px] flex flex-row justify-between items-end gap-[2vw]">
@@ -89,8 +102,9 @@
         </div>
     </section>
 
+    <!--Page 2 Video Introduction-->
 
-    <section class="px-4 sm:px-10 md:px-20 lg:px-30 pt-10 pb-12 md:pb-20 min-h-screen w-full bg-(--box2bg) flex flex-col justify-center md:justify-end items-center overflow-hidden">
+    <section class="px-4 sm:px-10 md:px-20 lg:px-30 pt-10 pb-12 md:pb-20  w-full bg-(--box2bg) flex flex-col justify-center md:justify-end items-center overflow-hidden">
 
         <h2 class="intro-title scale-[0.8]
         text-center text-[clamp(42px,13vw,300px)]
@@ -116,6 +130,7 @@
 
     </section>
     
+    <!--Page 3 About ME-->
 
     <section id="about" class="px-5 py-14 sm:p-10 lg:p-16 min-h-screen lg:min-h-[45rem] w-full bg-(--box3bg) flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-16 overflow-hidden">
 
@@ -166,7 +181,10 @@
     </section>
     
 
-    <section id="skills" class="px-5 py-14 sm:p-12 lg:p-20 min-h-full w-full bg-(--box4bg) flex flex-col justify-center items-center gap-10 lg:gap-12 shadow-lg overflow-hidden">
+    <!--Page 4 Skills/Tools-->
+
+    <section id="skills" class="px-5 py-14 sm:p-12 lg:p-20 min-h-full w-full bg-[url('./images/skilssbg.png')]
+           bg-cover bg-center bg-no-repeat flex flex-col justify-center items-center gap-10 lg:gap-12 shadow-lg overflow-hidden">
 
         <h1 class="skill-title text-[clamp(44px,11vw,100px)] leading-none text-center
             [font-family:var(--font1)]
@@ -261,7 +279,7 @@
     </section>
     
 
-
+    <!--Page 5 Projects-->
 
     <section id="projects" class="p-10 h-full w-full bg-(--box5bg) gap-2">
 
@@ -510,35 +528,127 @@
     </section>
 
 
+    
 
+    <!--Page 6 Contact ME-->
+
+    <section id="contacts" class="px-5 py-14 sm:p-10 lg:p-16 min-h-full w-full bg-(--box6bg) flex flex-col justify-center overflow-hidden">
+
+    <div class="w-full max-w-6xl mx-auto flex flex-col justify-center gap-8 sm:gap-10 p-2 sm:p-6 lg:p-5">
+
+            <div class="flex flex-col items-center sm:items-start gap-4 sm:gap-5">
+                <a href="mailto:aandrade@filamer.edu.ph"
+                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
+                        [font-family:var(--font2)] text-(--box6textcolor)
+                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                    <span>🖂 Email: aandrade@filamer.edu.ph</span>
+                </a>
+
+                <a href="https://www.facebook.com/alphamae.andrade" target="_blank" rel="noopener noreferrer"
+                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug
+                        [font-family:var(--font2)] text-(--box6textcolor)
+                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                    <span>ⓕ Facebook: Alpha Mae Andrade</span>
+                </a>
+
+                <a href="https://github.com/Alphayhton" target="_blank" rel="noopener noreferrer"
+                    class="group inline-flex items-center gap-2 py-1 text-[clamp(15px,2.2vw,25px)] leading-snug break-all sm:break-normal
+                        [font-family:var(--font2)] text-(--box6textcolor)
+                        transition-all duration-300 ease-out hover:translate-x-1.5 hover:underline">
+                    <span>☍ Github: https://github.com/Alphayhton</span>
+                </a>
+            </div>
+
+            <h1 class="skill-title text-center sm:text-right text-[clamp(44px,11vw,100px)] leading-none
+                    [font-family:var(--font1)] text-(--box4textcolor) text-shadow-lg select-none">
+                Contact Me
+            </h1>
+
+        </div>
+
+    </section>
+
+
+    <!--Page 7 Exhibit-->
     
     <section id="exhibit" class="min-h-screen w-full px-5 py-12 sm:px-10 md:px-14 lg:px-20
             bg-(--box7bg) flex flex-col justify-center overflow-hidden">
 
         <h1 class="skill-title pt-2 pb-6 lg:pt-6 lg:pb-10 text-[clamp(44px,11vw,100px)] leading-none text-center lg:text-left [font-family:var(--font1)] text-(--box7textcolor) select-none">
-            Exhibit Visit
+            Exhibit Visit 
         </h1>
 
-        <div class="w-full max-w-7xl mx-auto flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-14">
+        <div class=" w-full max-w-7xl mx-auto flex flex-col lg:flex-row justify-center items-center gap-10 lg:gap-14">
 
-            <div class="w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px] h-[440px] sm:h-[540px] lg:h-[600px] shrink-0
-                flex flex-col overflow-hidden
-                rounded-[20px] sm:rounded-[25px] border-12 sm:border-16 lg:border-20 items-center
-                gallery-float rotate-2 sm:rotate-4 lg:rotate-8
-                transition-all duration-500 ease-in-out
-                hover:shadow-[0_0_30px_rgba(255,255,255,0.8)]
-                hover:scale-105">
+           
+            <div class=" relative w-full max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]
+                        h-[440px] sm:h-[540px] lg:h-[600px] shrink-0
+                        flex flex-col overflow-hidden
+                        rounded-[20px] sm:rounded-[25px] border-12 sm:border-16 lg:border-20
+                        items-center gallery-float rotate-2 sm:rotate-4 lg:rotate-8
+                        transition-all duration-500 ease-in-out
+                        hover:shadow-[0_0_30px_rgba(255,255,255,0.8)]
+                        hover:scale-105">
 
-                <img class="h-1/3 w-full object-cover border-b-4 sm:border-b-5"
-                    src="images/exhibitp3.jpg" alt="Group photo">
+                <!-- PHOTO 1 -->
+                <div class="group relative h-1/3 w-full overflow-hidden border-b-4 sm:border-b-5">
+                    <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="images/exhibitp3.jpg"
+                        alt="Group photo at the first photobooth">
 
-                <img class="h-1/3 w-full object-cover border-b-4 sm:border-b-5"
-                    src="images/exhibitp1.jpg" alt="Solo photo">
+                    <div class="absolute inset-0 flex items-center justify-center
+                                bg-black/70 p-3 text-center
+                                opacity-100 sm:opacity-0
+                                transition-opacity duration-500
+                                group-hover:opacity-100">
 
-                <img class="h-1/3 w-full object-cover"
-                    src="images/exhibitp2.jpg" alt="Group photo">
+                        <p class="text-white text-sm sm:text-base font-medium
+                                [font-family:var(--font2)]">
+                            Our first photobooth stop, and of course, we had to capture the moment together!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PHOTO 2 -->
+                <div class="group relative h-1/3 w-full overflow-hidden border-b-4 sm:border-b-5">
+                    <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="images/exhibitp1.jpg"
+                        alt="Trying one of the exhibit projects">
+
+                    <div class="absolute inset-0 flex items-center justify-center
+                                bg-black/70 p-3 text-center
+                                opacity-100 sm:opacity-0
+                                transition-opacity duration-500
+                                group-hover:opacity-100">
+
+                        <p class="text-white text-sm sm:text-base font-medium
+                                [font-family:var(--font2)]">
+                            For a moment, it felt like being in an amusement park! So much fun and excitement.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PHOTO 3 -->
+                <div class="group relative h-1/3 w-full overflow-hidden">
+                    <img class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                        src="images/exhibitp2.jpg"
+                        alt="Last photobooth picture">
+
+                    <div class="absolute inset-0 flex items-center justify-center
+                                bg-black/70 p-3 text-center
+                                opacity-100 sm:opacity-0
+                                transition-opacity duration-500
+                                group-hover:opacity-100">
+
+                        <p class="text-white text-sm sm:text-base font-medium
+                                [font-family:var(--font2)]">
+                            The last photobooth we tried, SO CUTE!
+                        </p>
+                    </div>
+                </div>
 
             </div>
+
 
             <div class="w-full flex flex-col justify-center items-center px-2 sm:p-6 lg:p-8 gap-5 sm:gap-6">
 
@@ -558,41 +668,10 @@
                     </p>
 
                     <p>
-                        Who knew learning could be this fun? Today, we had the chance
-                        to explore the 3rd Year's Project Exhibit, where creativity,
-                        technology, and countless ideas came to life!
+                        Who knew learning could be this fun? On December 7, I had the chance to explore the 3rd Year's Project Exhibit with my bestfriends, Jolz and Lyren, where we experienced different creative and interactive projects. My favorite was the DIY photobooth because it was fun, unique, and gave us a chance to capture memories together. I also enjoyed trying the case game, which challenged our patience and problem-solving skills. What surprised me the most was seeing how students like us could turn their ideas into actual projects through creativity, teamwork, and hard work. Their works inspired me to think about what I could create when I reach 3rd year, and I hope to develop an interactive project that combines technology, creativity, and real-world usefulness. Overall, the exhibit reminded me that every great project starts with an idea and the courage to bring it to life.
                     </p>
 
-                    <p>
-                        I enjoyed trying out the different projects, especially because
-                        I got to experience them with my two friends, Jolz and Lyren.
-                        From exciting activities to challenging games, every corner
-                        of the exhibit had something interesting to offer. One of my
-                        favorites was their DIY photobooth, along with the fun games
-                        that tested our skills and patience. The case game was especially
-                        challenging, but that's what made it even more exciting!
-                    </p>
-
-                    <p>
-                        What amazed me the most was realizing how these projects were
-                        created by students who are also still learning, just like us.
-                        Seeing what they were able to accomplish made me think,
-                        "Wow, someday, I want to create something like this too!"
-                        Their work reminded me that great ideas don't have to start
-                        perfectly. Sometimes, all it takes is curiosity, creativity,
-                        teamwork, and the courage to try.
-                    </p>
-
-                    <p>
-                        Overall, the exhibit was more than just a fun experience.
-                        It gave me new ideas, inspiration, and a glimpse of what we
-                        could achieve as future IT professionals.
-                    </p>
-
-                    <p class="font-semibold text-center pt-3">
-                        A day full of fun, a mind full of ideas, and a little more
-                        motivation to create something amazing someday!
-                    </p>
+                    <p>| Touch the Strips!</p>
 
                 </div>
             </div>
@@ -600,39 +679,15 @@
         </div>
     </section>
 
-
-    <section id="contacts" class="px-5 py-12 sm:p-10 lg:p-16 min-h-full w-full bg-(--box6bg) flex flex-col justify-center overflow-hidden">
-
-        <div class="w-full max-w-6xl mx-auto flex flex-col justify-center gap-6 sm:gap-8 p-2 sm:p-6 lg:p-10">
-
-            <div class="flex flex-col gap-3 sm:gap-4">
-                <a href="mailto:aandrade@filamer.edu.ph"
-                    class="text-[clamp(16px,2.2vw,25px)] leading-snug break-all sm:break-normal hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
-                    🖂 Email: aandrade@filamer.edu.ph
-                </a>
-
-                <a href="https://www.facebook.com/alphamae.andrade" target="_blank" rel="noopener noreferrer"
-                    class="text-[clamp(16px,2.2vw,25px)] leading-snug hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
-                    ⓕ Facebook: Alpha Mae Andrade
-                </a>
-
-                <a href="https://github.com/Alphayhton" target="_blank" rel="noopener noreferrer"
-                    class="text-[clamp(16px,2.2vw,25px)] leading-snug break-all sm:break-normal hover:underline [font-family:var(--font2)] text-(--box6textcolor)">
-                    ☍ Github: https://github.com/Alphayhton
-                </a>
-            </div>
-
-            <h1 class="mt-2 sm:-mt-4 skill-title text-center sm:text-right text-[clamp(44px,11vw,100px)] leading-none [font-family:var(--font1)] text-(--box4textcolor) text-shadow-lg select-none">
-                Contact Me
-            </h1>
-
-        </div>
-
-    </section>
-
 </body>
 
-<footer class="w-full bg-(--box1bg) text-(--box1textcolor) px-6 py-10">
+
+
+
+
+
+
+<footer class="w-full bg-(--box1bg) text-(--box7textcolor) px-6 py-10">
 
     <div class="flex flex-col items-center justify-center gap-5">
 
@@ -641,13 +696,13 @@
             π ALPHAnometry
         </h2>
 
-        <p class="text-(--box1textcolor) text-sm text-center">
+        <p class="text-(--box7textcolor) text-sm text-center">
             One name, many sides, endless possibilities.
         </p>
 
-        <div class="w-full max-w-3xl border-t border-(--box1textcolor) pt-5">
+        <div class="w-full max-w-3xl border-t border-(--box7textcolor) pt-5">
 
-            <p class=" text-(--box1textcolor) text-xs text-center">
+            <p class=" text-(--box7textcolor) text-xs text-center">
                 © December, 9 2026
             </p>
 

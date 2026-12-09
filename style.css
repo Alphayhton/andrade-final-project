@@ -26,6 +26,8 @@
 }
 
 
+/* PAGE 1 */
+
 
 @keyframes my-slide-in {
     from {
@@ -39,6 +41,7 @@
         filter: blur(0);
     }
 }
+
 
 .my-label {
     animation: hero-slide-in 1s ease-out 0.2s both;
@@ -80,6 +83,7 @@
     }
 }
 
+
 .my-description {
     animation: paragraph-reveal 1.5s ease-out 1.3s both;
     transition: all 0.4s ease-in-out;
@@ -92,53 +96,7 @@
 }
 
 
-@keyframes about-float {
-    0%, 100% {
-        transform: translateY(0) scale(1);
-        text-shadow: 0 0 5px rgba(255,255,255,0.15);
-    }
-
-    50% {
-        transform: translateY(-10px) scale(1.02);
-        text-shadow:
-            0 0 12px rgba(255,255,255,0.35),
-            0 0 25px rgba(255,255,255,0.2);
-    }
-}
-
-.about-title {
-    animation: about-float 4s ease-in-out infinite;
-    transition: letter-spacing 0.5s ease, filter 0.5s ease;
-}
-
-.about-title:hover {
-    letter-spacing: 8px;
-    filter: brightness(1.3);
-}
-
-@keyframes skill-float {
-    0%, 100% {
-        transform: translateY(0) scale(1);
-        text-shadow: 0 0 5px rgba(255,255,255,0.15);
-    }
-
-    50% {
-        transform: translateY(-10px) scale(1.02);
-        text-shadow:
-            0 0 12px rgba(255,255,255,0.35),
-            0 0 25px rgba(255,255,255,0.2);
-    }
-}
-
-.skill-title {
-    animation: about-float 4s ease-in-out infinite;
-    transition: letter-spacing 0.5s ease, filter 0.5s ease;
-}
-
-.skill-title:hover {
-    letter-spacing: 8px;
-    filter: brightness(1.3);
-}
+/* PAGE 2 */
 
 
 @keyframes intro-reveal {
@@ -192,6 +150,64 @@
 
     filter: brightness(1.3);
 }
+
+
+/* PAGE 3 */
+
+
+@keyframes about-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        text-shadow: 0 0 5px rgba(255,255,255,0.15);
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.02);
+        text-shadow:
+            0 0 12px rgba(255,255,255,0.35),
+            0 0 25px rgba(255,255,255,0.2);
+    }
+}
+
+.about-title {
+    animation: about-float 4s ease-in-out infinite;
+    transition: letter-spacing 0.5s ease, filter 0.5s ease;
+}
+
+.about-title:hover {
+    letter-spacing: 8px;
+    filter: brightness(1.3);
+}
+
+
+
+@keyframes skill-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        text-shadow: 0 0 5px rgba(255,255,255,0.15);
+    }
+
+    50% {
+        transform: translateY(-10px) scale(1.02);
+        text-shadow:
+            0 0 12px rgba(255,255,255,0.35),
+            0 0 25px rgba(255,255,255,0.2);
+    }
+}
+
+.skill-title {
+    animation: about-float 4s ease-in-out infinite;
+    transition: letter-spacing 0.5s ease, filter 0.5s ease;
+}
+
+.skill-title:hover {
+    letter-spacing: 8px;
+    filter: brightness(1.3);
+}
+
+
+
+/* PAGE 4 */
 
 
 @keyframes skill-float {
@@ -271,7 +287,8 @@
 
 
 
-/* Hide the caption initially */
+
+/* PAGE 5 */
 .project-caption {
     max-height: 0;
     opacity: 0;
@@ -281,7 +298,6 @@
     transition: all 0.4s ease-in-out;
 }
 
-/* Reveal caption when hovering over the card */
 .project-card1:hover .project-caption {
     max-height: 250px;
     opacity: 1;
@@ -329,7 +345,6 @@
 }
 
 
-/* Initially hide all captions */
 .project-caption {
     max-height: 0;
     opacity: 0;
@@ -339,7 +354,7 @@
     transition: all 0.4s ease-in-out;
 }
 
-/* Reveal captions when hovering over each card */
+
 .project-card1:hover .project-caption,
 .project-card2:hover .project-caption,
 .project-card3:hover .project-caption,
@@ -353,15 +368,14 @@
 
 
 
+/* NAVIGATION */
 
 
-/* Smooth navigation scrolling */
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 90px;
 }
 
-/* Navigation hover effect */
 .nav-link {
     position: relative;
     text-decoration: none;
@@ -369,7 +383,6 @@ html {
                 transform 0.3s ease-in-out;
 }
 
-/* Animated underline */
 .nav-link::after {
     content: "";
     position: absolute;
@@ -381,7 +394,6 @@ html {
     transition: width 0.3s ease-in-out;
 }
 
-/* Hover animation */
 .nav-link:hover {
     transform: translateY(-2px);
 }
@@ -390,15 +402,22 @@ html {
     width: 100%;
 }
 
-/* Keyboard accessibility */
 .nav-link:focus-visible {
     outline: 2px solid var(--box1textcolor);
     outline-offset: 5px;
     border-radius: 2px;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 5rem; 
+}
 
 
+/* PAGE 6 */
 
 
 @keyframes float-gallery {
@@ -413,3 +432,4 @@ html {
 .gallery-float {
     animation: float-gallery 3s ease-in-out infinite;
 }
+
